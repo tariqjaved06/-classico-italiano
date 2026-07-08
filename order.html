@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Place Your Order | Classico Italiano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./dist/output.css" rel="stylesheet" />
+    <style>
+      .quantity-btn {
+        width: 2rem;
+        height: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 0.25rem;
+        border: 1px solid rgba(42, 29, 20, 0.2);
+        background-color: #ffffff;
+        color: #2a1d14;
+        font-weight: 600;
+        transition: all 0.15s ease;
+        cursor: pointer;
+      }
+      .quantity-btn:hover {
+        background-color: #2a1d14;
+        color: #f6efe2;
+        border-color: #2a1d14;
+      }
+      .quantity-btn:active {
+        transform: scale(0.95);
+      }
+      /* Custom thin scrollbar */
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: rgba(42, 29, 20, 0.2);
+        border-radius: 3px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: rgba(42, 29, 20, 0.4);
+      }
+    </style>
+  </head>
+  <body class="text-espresso bg-cream min-h-screen flex flex-col">
+    <!-- NAV -->
+    <nav class="flex items-center justify-between px-8 py-5 bg-cream border-b border-espresso/10">
+      <a href="index.html" class="font-display italic text-2xl font-semibold text-tomato">
+        Classico Italiano
+      </a>
+      <ul class="hidden md:flex gap-10 text-espresso/80 font-medium text-sm tracking-wide uppercase">
+        <li><a href="index.html" class="hover:text-tomato transition">Home</a></li>
+        <li><a href="menu.html" class="hover:text-tomato transition">Our Foods</a></li>
+        <li><a href="index.html#gallery" class="hover:text-tomato transition">Our Locations</a></li>
+        <li><a href="about.html" class="hover:text-tomato transition">About Us</a></li>
+      </ul>
+      <div class="flex items-center gap-5">
+        <a href="order.html" class="stamp-btn bg-tomato text-cream px-5 py-2.5 rounded-sm font-semibold text-sm inline-block">
+          Order Now
+        </a>
+        <button aria-label="Cart" class="text-espresso/70 hover:text-tomato transition">🛒</button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="bg-espresso text-cream px-8 py-16 text-center relative overflow-hidden">
+      <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-tomato/10 rounded-full blur-3xl"></div>
+      <div class="max-w-2xl mx-auto flex flex-col items-center gap-4 relative z-10">
+        <div class="flex items-center gap-3 text-gold text-xs font-semibold tracking-[0.2em] uppercase">
+          <span class="w-8 h-px bg-gold"></span> A Casa Tua <span class="w-8 h-px bg-gold"></span>
+        </div>
+        <h1 class="font-display font-semibold text-5xl">Order Online</h1>
+        <p class="text-cream/70 text-lg leading-relaxed max-w-lg">
+          Bring the traditional taste of Firenze directly to your dining table.
+        </p>
+      </div>
+    </section>
+
+    <!-- MAIN CONTAINER -->
+    <main class="flex-1 max-w-7xl w-full mx-auto my-12 px-4 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <!-- LEFT: CUSTOMER FORM & SUMMARY -->
+      <form id="order-form" class="lg:col-span-5 bg-white p-6 md:p-8 rounded-lg shadow-lg flex flex-col gap-5 h-fit border border-espresso/5">
+        <h2 class="font-display font-semibold text-2xl text-tomato border-b border-espresso/10 pb-3 mb-2">
+          Delivery Details
+        </h2>
+        
+        <div class="flex flex-col gap-1.5">
+          <label for="customer-name" class="text-sm font-semibold text-espresso/80">Full Name</label>
+          <input type="text" id="customer-name" required class="border border-espresso/20 rounded-md px-4 py-2.5 bg-white focus:outline-none focus:border-tomato transition">
+        </div>
+        
+        <div class="flex flex-col gap-1.5">
+          <label for="contact-number" class="text-sm font-semibold text-espresso/80">Contact Number</label>
+          <input type="tel" id="contact-number" required class="border border-espresso/20 rounded-md px-4 py-2.5 bg-white focus:outline-none focus:border-tomato transition" placeholder="e.g. +92 300 1234567">
+        </div>
+        
+        <div class="flex flex-col gap-1.5">
+          <label for="delivery-address" class="text-sm font-semibold text-espresso/80">Delivery Address</label>
+          <textarea id="delivery-address" required rows="3" class="border border-espresso/20 rounded-md px-4 py-2.5 bg-white focus:outline-none focus:border-tomato transition resize-none" placeholder="Street Address, Apartment/Suite"></textarea>
+        </div>
+        
+        <div class="flex flex-col gap-1.5">
+          <label for="postal-code" class="text-sm font-semibold text-espresso/80">Postal Code</label>
+          <input type="text" id="postal-code" required class="border border-espresso/20 rounded-md px-4 py-2.5 bg-white focus:outline-none focus:border-tomato transition">
+        </div>
+
+        <!-- Order Summary panel inside the form -->
+        <div class="bg-cream/40 p-5 rounded-md border border-espresso/5 mt-4">
+          <h3 class="font-display font-semibold text-lg text-espresso border-b border-espresso/15 pb-2 mb-3">Order Summary</h3>
+          
+          <div id="summary-items" class="flex flex-col gap-3 max-h-48 overflow-y-auto custom-scrollbar mb-4">
+            <p class="text-sm text-espresso/60 italic">No dishes selected yet. Select items from the menu on the right.</p>
+          </div>
+          
+          <div class="border-t border-espresso/10 pt-3 flex justify-between items-baseline">
+            <span class="font-semibold text-espresso">Total Amount:</span>
+            <span id="summary-total" class="font-display font-semibold text-2xl text-tomato">€0.00</span>
+          </div>
+        </div>
+
+        <button type="submit" class="stamp-btn bg-tomato text-cream w-full py-3.5 rounded-sm font-semibold text-sm mt-3">
+          Place Order
+        </button>
+      </form>
+
+      <!-- RIGHT: MENU SELECTION -->
+      <div class="lg:col-span-7 flex flex-col gap-6">
+        <div class="bg-white p-6 md:p-8 rounded-lg shadow-lg border border-espresso/5">
+          <h2 class="font-display font-semibold text-2xl text-tomato border-b border-espresso/10 pb-3 mb-6">
+            Menu Selection
+          </h2>
+          
+          <!-- Category sections will load here -->
+          <div id="order-menu-container" class="flex flex-col gap-8">
+            <p class="text-espresso/60 text-center py-10">Loading Italian dishes...</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- CONFIRMATION MODAL OVERLAY -->
+    <div id="success-modal" class="fixed inset-0 bg-espresso/80 backdrop-blur-sm hidden items-center justify-center z-50 p-4 transition-all duration-300">
+      <div id="success-modal-content" class="bg-cream max-w-lg w-full rounded-lg shadow-2xl p-6 md:p-8 relative transform transition-all duration-300 scale-95 opacity-0 text-center flex flex-col items-center gap-4">
+        <!-- Success Icon -->
+        <div class="w-16 h-16 bg-olive/10 text-olive rounded-full flex items-center justify-center text-4xl mb-2">
+          ✓
+        </div>
+        
+        <h2 class="font-display font-semibold text-3xl text-tomato">Order Confirmed!</h2>
+        <p class="text-espresso/70 text-sm leading-relaxed max-w-md">
+          Grazie! Your delicious Italian meal has been requested. We have logged the details to the console, and our kitchen is preparing it with fresh basil.
+        </p>
+
+        <div class="bg-white/60 p-4 rounded-md border border-espresso/5 text-left w-full text-sm flex flex-col gap-2 my-2">
+          <p><strong>Customer Name:</strong> <span id="conf-name"></span></p>
+          <p><strong>Contact:</strong> <span id="conf-phone"></span></p>
+          <p><strong>Delivery To:</strong> <span id="conf-address"></span></p>
+          <p><strong>Total Paid:</strong> <span id="conf-total" class="font-semibold text-tomato text-base"></span></p>
+        </div>
+
+        <button id="success-modal-close" class="stamp-btn bg-tomato text-cream px-8 py-3 rounded-sm font-semibold text-sm mt-2 w-full md:w-auto cursor-pointer">
+          Done
+        </button>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-espresso text-cream px-8 py-16 mt-auto">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+        <div class="flex flex-col gap-4">
+          <div class="font-display italic text-2xl font-semibold text-gold">
+            Classico Italiano
+          </div>
+          <p class="text-cream/60 text-sm leading-relaxed">
+            Authentic Italian flavors, handmade daily, since 1978.
+          </p>
+          <div class="flex gap-4 mt-2">
+            <a href="#" aria-label="Instagram" class="text-cream/70 hover:text-gold transition">Instagram</a>
+            <a href="#" aria-label="Facebook" class="text-cream/70 hover:text-gold transition">Facebook</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Quick Links</h4>
+          <a href="menu.html" class="text-cream/60 hover:text-gold transition text-sm">Our Foods</a>
+          <a href="index.html#gallery" class="text-cream/60 hover:text-gold transition text-sm">Our Locations</a>
+          <a href="about.html" class="text-cream/60 hover:text-gold transition text-sm">About Us</a>
+          <a href="index.html#reservation" class="text-cream/60 hover:text-gold transition text-sm">Book a Table</a>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Opening Hours</h4>
+          <p class="text-cream/60 text-sm">Mon – Fri: 11:00 AM – 10:00 PM</p>
+          <p class="text-cream/60 text-sm">Sat – Sun: 10:00 AM – 11:00 PM</p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Contact</h4>
+          <p class="text-cream/60 text-sm">Via Angelo Tavanti, Firenze, Italy</p>
+          <p class="text-cream/60 text-sm">+92 300 1234567</p>
+          <p class="text-cream/60 text-sm">hello@classicoitaliano.com</p>
+        </div>
+      </div>
+
+      <div class="max-w-6xl mx-auto border-t border-cream/10 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-cream/40 text-xs">© 2026 Classico Italiano. All rights reserved.</p>
+        <p class="text-cream/40 text-xs">Crafted with ❤️ and fresh basil.</p>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="./js/dishes.js"></script>
+    <script src="./js/order.js"></script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dish Details | Classico Italiano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./dist/output.css" rel="stylesheet" />
+  </head>
+  <body class="text-espresso">
+
+    <!-- NAV -->
+    <nav class="flex items-center justify-between px-8 py-5 bg-cream border-b border-espresso/10">
+      <a href="index.html" class="font-display italic text-2xl font-semibold text-tomato">
+        Classico Italiano
+      </a>
+      <ul class="hidden md:flex gap-10 text-espresso/80 font-medium text-sm tracking-wide uppercase">
+        <li><a href="index.html" class="hover:text-tomato transition">Home</a></li>
+        <li><a href="menu.html" class="hover:text-tomato transition">Our Foods</a></li>
+        <li><a href="index.html#gallery" class="hover:text-tomato transition">Our Locations</a></li>
+        <li><a href="about.html" class="hover:text-tomato transition">About Us</a></li>
+      </ul>
+      <div class="flex items-center gap-5">
+        <a href="order.html" target="_blank" class="stamp-btn bg-tomato text-cream px-5 py-2.5 rounded-sm font-semibold text-sm inline-block">
+          Order Now
+        </a>
+        <button aria-label="Cart" class="text-espresso/70 hover:text-tomato transition">🛒</button>
+      </div>
+    </nav>
+
+    <!-- BACK LINK -->
+    <div class="px-8 pt-8 max-w-4xl mx-auto">
+      <a href="menu.html" class="text-sm text-espresso/60 hover:text-tomato transition">&larr; Back to Menu</a>
+    </div>
+
+    <!-- DISH DETAILS -->
+    <section class="px-8 py-12">
+      <div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-12">
+
+        <!-- Image -->
+        <div class="flex-1">
+          <img id="dish-image" src="" alt="" class="w-full h-[400px] object-cover rounded-sm shadow-xl">
+        </div>
+
+        <!-- Info -->
+        <div class="flex-1 flex flex-col gap-4">
+          <div class="flex items-baseline gap-3">
+            <h1 id="dish-name" class="font-display font-semibold text-4xl text-tomato"></h1>
+            <span id="dish-english" class="dish-english text-lg"></span>
+          </div>
+
+          <span id="dish-price" class="font-display font-semibold text-2xl text-espresso"></span>
+
+          <p id="dish-description" class="text-espresso/70 leading-relaxed"></p>
+
+          <div>
+            <h3 class="font-display font-semibold text-lg mb-3 mt-4">Ingredients</h3>
+            <ul id="dish-ingredients" class="flex flex-wrap gap-2"></ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-espresso text-cream px-8 py-16">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+        <div class="flex flex-col gap-4">
+          <div class="font-display italic text-2xl font-semibold text-gold">Classico Italiano</div>
+          <p class="text-cream/60 text-sm leading-relaxed">Authentic Italian flavors, handmade daily, since 1978.</p>
+          <div class="flex gap-4 mt-2">
+            <a href="#" aria-label="Instagram" class="text-cream/70 hover:text-gold transition">Instagram</a>
+            <a href="#" aria-label="Facebook" class="text-cream/70 hover:text-gold transition">Facebook</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Quick Links</h4>
+          <a href="menu.html" class="text-cream/60 hover:text-gold transition text-sm">Our Foods</a>
+          <a href="index.html#gallery" class="text-cream/60 hover:text-gold transition text-sm">Our Locations</a>
+          <a href="about.html" class="text-cream/60 hover:text-gold transition text-sm">About Us</a>
+          <a href="index.html#reservation" class="text-cream/60 hover:text-gold transition text-sm">Book a Table</a>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Opening Hours</h4>
+          <p class="text-cream/60 text-sm">Mon – Fri: 11:00 AM – 10:00 PM</p>
+          <p class="text-cream/60 text-sm">Sat – Sun: 10:00 AM – 11:00 PM</p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Contact</h4>
+          <p class="text-cream/60 text-sm">Via Angelo Tavanti, Firenze, Italy</p>
+          <p class="text-cream/60 text-sm">+92 300 1234567</p>
+          <p class="text-cream/60 text-sm">hello@classicoitaliano.com</p>
+        </div>
+      </div>
+
+      <div class="max-w-6xl mx-auto border-t border-cream/10 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-cream/40 text-xs">© 2026 Classico Italiano. All rights reserved.</p>
+        <p class="text-cream/40 text-xs">Crafted with ❤️ and fresh basil.</p>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS: dishes.js must load BEFORE menu-details.js -->
+    <script src="./js/dishes.js"></script>
+    <script src="./js/menu-details.js"></script>
+  </body>
+</html>

@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classico Italiano | Italian Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./dist/output.css" rel="stylesheet" />
+</head>
+  <body class="text-espresso">
+    <!-- NAV -->
+    <nav
+      class="flex items-center justify-between px-8 py-5 bg-cream border-b border-espresso/10"
+    >
+      <a
+        href="index.html"
+        class="font-display italic text-2xl font-semibold text-tomato"
+      >
+        Classico Italiano
+      </a>
+
+      <ul
+        class="hidden md:flex gap-10 text-espresso/80 font-medium text-sm tracking-wide uppercase"
+      >
+        <li>
+          <a href="index.html" class="text-tomato transition">Home</a>
+        </li>
+        <li>
+          <a href="menu.html" class="hover:text-tomato transition">Our Foods</a>
+        </li>
+        <li>
+          <a href="#gallery" class="hover:text-tomato transition"
+            >Our Locations</a
+          >
+        </li>
+        <li>
+          <a href="about.html" class="hover:text-tomato transition">About Us</a>
+        </li>
+      </ul>
+
+      <div class="flex items-center gap-5">
+        <a
+          href="order.html"
+          target="_blank"
+          class="stamp-btn bg-tomato text-cream px-5 py-2.5 rounded-sm font-semibold text-sm inline-block"
+        >
+          Order Now
+        </a>
+        <button
+          aria-label="Cart"
+          class="text-espresso/70 hover:text-tomato transition"
+        >
+          🛒
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      class="bg-espresso text-cream px-8 py-20 flex flex-col md:flex-row items-center justify-between gap-14 relative overflow-hidden"
+    >
+      <!-- subtle texture glow -->
+      <div
+        class="absolute -top-24 -left-24 w-96 h-96 bg-tomato/10 rounded-full blur-3xl"
+      ></div>
+      <div
+        class="absolute bottom-0 right-0 w-72 h-72 bg-olive/20 rounded-full blur-3xl"
+      ></div>
+
+      <div class="max-w-lg flex flex-col gap-6 relative z-10">
+        <div
+          class="flex items-center gap-3 text-gold text-xs font-semibold tracking-[0.2em] uppercase"
+        >
+          <span class="w-8 h-px bg-gold"></span> Since 1978
+        </div>
+
+        <h1 class="font-display font-semibold text-5xl leading-[1.05]">
+          Authentic Italian flavors in the
+          <em class="italic text-gold not-italic font-medium">heart</em> of the
+          city
+        </h1>
+
+        <p class="text-cream/70 text-lg leading-relaxed">
+          Experience handmade pasta, wood-fired classics, and recipes passed
+          down through generations — crafted fresh, every single day.
+        </p>
+
+        <svg
+          viewBox="0 0 120 20"
+          class="w-28 opacity-80"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M2 10 C 20 2, 30 18, 45 10 S 70 2, 85 10 S 100 18, 118 10"
+            stroke="#C89A3E"
+            stroke-width="1.5"
+            stroke-linecap="round"
+          />
+          <circle cx="10" cy="9" r="2.5" fill="#C89A3E" />
+          <circle cx="60" cy="9" r="2.5" fill="#F6EFE2" />
+          <circle cx="110" cy="9" r="2.5" fill="#C89A3E" />
+        </svg>
+
+        <div class="flex gap-4">
+          <a
+            href="order.html"
+            target="_blank"
+            class="stamp-btn bg-tomato text-cream px-6 py-3 rounded-sm font-semibold text-sm inline-block"
+          >
+            Order Online
+          </a>
+          <a
+            href="#reservation"
+            class="outline-btn border border-cream/50 text-cream px-6 py-3 rounded-sm font-semibold text-sm hover:bg-cream hover:text-espresso transition"
+          >
+            Book a Table
+          </a>
+        </div>
+      </div>
+
+      <div class="relative z-10">
+        <img
+          src="./images/hero/pasta.jpg"
+          alt="Signature pasta dish"
+          class="w-[600px] h-[420px] object-cover rounded-sm shadow-2xl border-4 border-cream/10"
+        />
+        <div
+          class="absolute -bottom-5 -left-5 bg-gold text-espresso font-display italic text-sm px-4 py-2 rounded-sm shadow-lg"
+        >
+          Fatto a Mano — handmade daily
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="px-8 py-24 text-center bg-cream">
+      <div
+        class="flex items-center justify-center gap-3 text-olive text-xs font-semibold tracking-[0.2em] uppercase mb-4"
+      >
+        <span class="w-8 h-px bg-olive"></span> The Menu
+        <span class="w-8 h-px bg-olive"></span>
+      </div>
+      <h2 class="font-display font-semibold text-4xl mb-16">
+        We Offer Top Notch Cuisine
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <!-- Starters -->
+        <div class="relative rounded-sm overflow-hidden group">
+          <img
+            src="./images/menu/starters.jpg"
+            alt="Starters"
+            class="w-full h-[480px] object-cover transition duration-500 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/20 to-transparent flex flex-col items-center justify-end p-6 text-cream"
+          >
+            <h3 class="font-display font-semibold text-2xl mb-2">Starters</h3>
+            <p class="text-cream/70 text-sm mb-4">
+              Bruschetta, arancini, and antipasti to awaken your appetite.
+            </p>
+            <a
+              href="menu.html#starters"
+              class="outline-btn border border-cream/60 px-5 py-2 rounded-sm text-sm font-semibold hover:bg-cream hover:text-espresso transition"
+            >
+              View More
+            </a>
+          </div>
+        </div>
+
+        <!-- Main Course -->
+        <div class="relative rounded-sm overflow-hidden group">
+          <img
+            src="./images/menu/main-course.jpg"
+            alt="Main Course"
+            class="w-full h-[480px] object-cover transition duration-500 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-tomatodark/90 via-espresso/20 to-transparent flex flex-col items-center justify-end p-6 text-cream"
+          >
+            <h3 class="font-display font-semibold text-2xl mb-2">
+              Main Course
+            </h3>
+            <p class="text-cream/70 text-sm mb-4">
+              Handmade pasta, wood-fired pizza, and classic Italian entrees.
+            </p>
+            <a
+              href="menu.html#mains"
+              class="outline-btn border border-cream/60 px-5 py-2 rounded-sm text-sm font-semibold hover:bg-cream hover:text-espresso transition"
+            >
+              View More
+            </a>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="relative rounded-sm overflow-hidden group">
+          <img
+            src="./images/menu/desserts.jpg"
+            alt="Desserts"
+            class="w-full h-[480px] object-cover transition duration-500 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-olive/90 via-espresso/20 to-transparent flex flex-col items-center justify-end p-6 text-cream"
+          >
+            <h3 class="font-display font-semibold text-2xl mb-2">Desserts</h3>
+            <p class="text-cream/70 text-sm mb-4">
+              Tiramisu, panna cotta, and gelato to finish your meal sweetly.
+            </p>
+            <a
+              href="menu.html#desserts"
+              class="outline-btn border border-cream/60 px-5 py-2 rounded-sm text-sm font-semibold hover:bg-cream hover:text-espresso transition"
+            >
+              View More
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="bg-paper px-8 py-24 text-center">
+      <div class="max-w-3xl mx-auto flex flex-col items-center gap-6">
+        <!-- <span class="font-display text-6xl text-tomato leading-none">“</span> -->
+        <p
+          class="font-display italic text-3xl md:text-4xl font-medium text-espresso leading-snug"
+        >
+          Good things come to those who cook for others.
+        </p>
+        <span class="w-16 h-1 bg-tomato rounded-full"></span>
+        <p class="text-espresso/60 font-medium tracking-wide uppercase text-sm">
+          — Classico Italiano
+        </p>
+      </div>
+      <!-- Reservation Form -->
+      <section id="reservation" class="bg-paper px-8 py-24">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <div
+            class="flex items-center justify-center gap-3 text-tomato text-xs font-semibold tracking-[0.2em] uppercase mb-4"
+          >
+            <span class="w-8 h-px bg-tomato"></span> Reservation
+            <span class="w-8 h-px bg-tomato"></span>
+          </div>
+          <h2 class="font-display font-semibold text-4xl mb-4">Book a Table</h2>
+          <p class="text-espresso/60">
+            Reserve your spot for an evening of authentic Italian flavors in
+            Firenze.
+          </p>
+        </div>
+
+        <form
+          class="max-w-2xl mx-auto bg-cream rounded-lg shadow-lg p-10 flex flex-col gap-6"
+        >
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="flex flex-col gap-2">
+              <label for="name" class="text-sm font-semibold text-espresso/80"
+                >Full Name</label
+              >
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                class="border border-espresso/20 rounded-md px-4 py-3 bg-white focus:outline-none focus:border-tomato transition"
+              />
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label for="phone" class="text-sm font-semibold text-espresso/80"
+                >Phone Number</label
+              >
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                required
+                class="border border-espresso/20 rounded-md px-4 py-3 bg-white focus:outline-none focus:border-tomato transition"
+              />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex flex-col gap-2">
+              <label for="date" class="text-sm font-semibold text-espresso/80"
+                >Date</label
+              >
+              <input
+                type="date"
+                id="date"
+                name="date"
+                required
+                class="border border-espresso/20 rounded-md px-4 py-3 bg-white focus:outline-none focus:border-tomato transition"
+              />
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label for="time" class="text-sm font-semibold text-espresso/80"
+                >Time</label
+              >
+              <input
+                type="time"
+                id="time"
+                name="time"
+                required
+                class="border border-espresso/20 rounded-md px-4 py-3 bg-white focus:outline-none focus:border-tomato transition"
+              />
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label for="guests" class="text-sm font-semibold text-espresso/80"
+                >Guests</label
+              >
+              <select
+                id="guests"
+                name="guests"
+                class="border border-espresso/20 rounded-md px-4 py-3 bg-white focus:outline-none focus:border-tomato transition"
+              >
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <label for="message" class="text-sm font-semibold text-espresso/80"
+              >Special Requests (optional)</label
+            >
+            <textarea
+              id="message"
+              name="message"
+              rows="3"
+              class="border border-espresso/20 rounded-md px-4 py-3 bg-white focus:outline-none focus:border-tomato transition resize-none"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="stamp-btn bg-tomato text-cream px-6 py-3 rounded-md font-semibold text-sm w-fit mx-auto mt-2"
+          >
+            Confirm Reservation
+          </button>
+        </form>
+      </section>
+
+      <section id="gallery" class="px-8 py-24 bg-cream">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <div
+            class="flex items-center justify-center gap-3 text-olive text-xs font-semibold tracking-[0.2em] uppercase mb-4"
+          >
+            <span class="w-8 h-px bg-olive"></span> Gallery
+            <span class="w-8 h-px bg-olive"></span>
+          </div>
+          <h2 class="font-display font-semibold text-4xl mb-4">
+            A Taste of Firenze
+          </h2>
+          <p class="text-espresso/60">
+            A glimpse into our kitchen, our dishes, and the moments we love to
+            share.
+          </p>
+        </div>
+
+        <!-- Gallery tabs -->
+        <div class="flex justify-center gap-6 mb-10 text-sm font-semibold uppercase tracking-wide">
+          <button id="tab-all" class="gallery-tab border-b-2 border-tomato text-tomato pb-1 transition cursor-pointer">All</button>
+          <button id="tab-food" class="gallery-tab border-b-2 border-transparent text-espresso/60 hover:text-tomato pb-1 transition cursor-pointer">Food & Kitchen</button>
+          <button id="tab-locations" class="gallery-tab border-b-2 border-transparent text-espresso/60 hover:text-tomato pb-1 transition cursor-pointer">Our Locations</button>
+        </div>
+
+        <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+          <img
+            src="./images/gallery/1.jpg"
+            alt="Gallery photo 1"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item"
+            data-category="food"
+          />
+          <img
+            src="./images/gallery/2.jpg"
+            alt="Gallery photo 2"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item md:mt-8"
+            data-category="food"
+          />
+          <img
+            src="./images/gallery/3.jpg"
+            alt="Gallery photo 3"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item"
+            data-category="food"
+          />
+          <img
+            src="./images/gallery/4.jpg"
+            alt="Gallery photo 4"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item md:mt-8"
+            data-category="food"
+          />
+          <img
+            src="./images/gallery/5.jpg"
+            alt="Gallery photo 5"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item"
+            data-category="food"
+          />
+          <img
+            src="./images/gallery/6.jpg"
+            alt="Gallery photo 6"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item md:mt-8"
+            data-category="food"
+          />
+          <img
+            src="./images/gallery/7.jpg"
+            alt="Gallery photo 7"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item"
+            data-category="food"
+          />
+          <img
+            src="./images/gallery/8.jpg"
+            alt="Gallery photo 8"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item md:mt-8"
+            data-category="food"
+          />
+          <!-- Locations -->
+          <img
+            src="./images/gallery/restaurant_exterior.png"
+            alt="Classico Italiano Exterior"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item"
+            data-category="locations"
+          />
+          <img
+            src="./images/gallery/restaurant_interior.png"
+            alt="Classico Italiano Interior"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item md:mt-8"
+            data-category="locations"
+          />
+          <img
+            src="./images/gallery/restaurant_seating.png"
+            alt="Classico Italiano Seating Area"
+            class="w-full h-64 object-cover rounded-sm cursor-pointer hover:opacity-80 transition gallery-img gallery-item"
+            data-category="locations"
+          />
+        </div>
+      </section>
+
+      <!-- Lightbox modal -->
+      <div
+        id="lightbox"
+        class="fixed inset-0 bg-espresso/95 hidden items-center justify-center z-50 px-8"
+      >
+        <button
+          id="lightbox-close"
+          class="absolute top-6 right-8 text-cream text-3xl hover:text-gold transition"
+        >
+          &times;
+        </button>
+        <img
+          id="lightbox-img"
+          src=""
+          alt=""
+          class="max-w-3xl max-h-[80vh] object-contain rounded-sm"
+        />
+      </div>
+      <!-- Footer -->
+    </section>
+    <footer class="bg-espresso text-cream px-8 py-16">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+        <!-- Brand -->
+        <div class="flex flex-col gap-4">
+          <div class="font-display italic text-2xl font-semibold text-gold">
+            Classico Italiano
+          </div>
+          <p class="text-cream/60 text-sm leading-relaxed">
+            Authentic Italian flavors, handmade daily, since 1978.
+          </p>
+          <div class="flex gap-4 mt-2">
+            <a
+              href="#"
+              aria-label="Instagram"
+              class="text-cream/70 hover:text-gold transition"
+              >Instagram</a
+            >
+            <a
+              href="#"
+              aria-label="Facebook"
+              class="text-cream/70 hover:text-gold transition"
+              >Facebook</a
+            >
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Quick Links</h4>
+          <a href="menu.html" class="text-cream/60 hover:text-gold transition text-sm"
+            >Our Foods</a
+          >
+          <a href="#gallery" class="text-cream/60 hover:text-gold transition text-sm"
+            >Our Locations</a
+          >
+          <a href="about.html" class="text-cream/60 hover:text-gold transition text-sm"
+            >About Us</a
+          >
+          <a href="#reservation" class="text-cream/60 hover:text-gold transition text-sm"
+            >Book a Table</a
+          >
+        </div>
+
+        <!-- Hours -->
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Opening Hours</h4>
+          <p class="text-cream/60 text-sm">Mon – Fri: 11:00 AM – 10:00 PM</p>
+          <p class="text-cream/60 text-sm">Sat – Sun: 10:00 AM – 11:00 PM</p>
+        </div>
+
+        <!-- Contact -->
+        <div class="flex flex-col gap-3">
+          <h4 class="font-display font-semibold text-lg mb-2">Contact</h4>
+          <p class="text-cream/60 text-sm">
+            Via Angelo Tavanti, Firenze, Italy
+          </p>
+          <p class="text-cream/60 text-sm">+92 300 1234567</p>
+          <p class="text-cream/60 text-sm">hello@classicoitaliano.com</p>
+        </div>
+      </div>
+
+      <div
+        class="max-w-6xl mx-auto border-t border-cream/10 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4"
+      >
+        <p class="text-cream/40 text-xs">
+          © 2026 Classico Italiano. All rights reserved.
+        </p>
+        <p class="text-cream/40 text-xs">Crafted with ❤️ and fresh basil.</p>
+      </div>
+    </footer>
+    <script src="./js/gallery.js"></script>
+  </body>
+</html>
