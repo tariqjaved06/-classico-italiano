@@ -2,18 +2,18 @@
 
 # Classico Italiano
 
-A multi-page restaurant website featuring an interactive menu, dynamic dish gallery, and a custom design system — built with HTML5, Tailwind CSS v4, and vanilla JavaScript.
+A restaurant website with a browsable menu and a filterable dish gallery.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/Deployed-GitHub_Pages-222?style=flat&logo=github&logoColor=white)
-
-`[Add Project Screenshot Here]`
+<sub>HTML · Tailwind CSS v4 · Vanilla JavaScript</sub>
 
 </div>
 
----
+## At a glance
+
+| Area | Details |
+| --- | --- |
+| Explore | Browse the menu, visit the dish gallery, and find contact information. |
+| Start here | Open `index.html` in a browser. |
 
 ## About
 
